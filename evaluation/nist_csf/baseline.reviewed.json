@@ -1627,7 +1627,9 @@
           "relevance_score": 0.09569931
         }
       ],
-      "abstained": false
+      "abstained": false,
+      "human_answer_correct": true,
+      "human_contains_unsupported_claims": true
     },
     {
       "id": "nist-a018",
@@ -1723,7 +1725,9 @@
           "relevance_score": 0.2017768
         }
       ],
-      "abstained": false
+      "abstained": false,
+      "human_answer_correct": true,
+      "human_contains_unsupported_claims": false
     },
     {
       "id": "nist-a019",
@@ -1808,7 +1812,9 @@
           "relevance_score": 0.13088292
         }
       ],
-      "abstained": false
+      "abstained": false,
+      "human_answer_correct": true,
+      "human_contains_unsupported_claims": false
     },
     {
       "id": "nist-a020",
@@ -1936,7 +1942,9 @@
           "relevance_score": 0.11753774
         }
       ],
-      "abstained": false
+      "abstained": false,
+      "human_answer_correct": true,
+      "human_contains_unsupported_claims": false
     },
     {
       "id": "nist-a021",
@@ -2030,7 +2038,10 @@
           "relevance_score": 0.15342337
         }
       ],
-      "abstained": false
+      "abstained": false,
+      "human_answer_correct": true,
+      "human_contains_unsupported_claims": false,
+      "human_comments": "reference_answer is not correct. The answer is correct, the correct chunk is in the first source document. Citation is also incorrect."
     },
     {
       "id": "nist-a022",
@@ -2136,7 +2147,9 @@
           "relevance_score": 0.21590972
         }
       ],
-      "abstained": false
+      "abstained": false,
+      "human_answer_correct": true,
+      "human_contains_unsupported_claims": false
     },
     {
       "id": "nist-a023",
@@ -2220,7 +2233,10 @@
           "relevance_score": 0.11321056
         }
       ],
-      "abstained": false
+      "abstained": false,
+      "human_answer_correct": false,
+      "human_contains_unsupported_claims": false,
+      "human_comments": "Supported documents has full answer, but the answer is not complete."
     },
     {
       "id": "nist-a024",
@@ -2305,7 +2321,9 @@
           "relevance_score": 0.21692842
         }
       ],
-      "abstained": false
+      "abstained": false,
+      "human_answer_correct": true,
+      "human_contains_unsupported_claims": false
     },
     {
       "id": "nist-a025",
@@ -2402,7 +2420,9 @@
           "relevance_score": 0.185969
         }
       ],
-      "abstained": false
+      "abstained": false,
+      "human_answer_correct": true,
+      "human_contains_unsupported_claims": false
     },
     {
       "id": "nist-a026",
@@ -2488,7 +2508,9 @@
           "relevance_score": 0.35364735
         }
       ],
-      "abstained": false
+      "abstained": false,
+      "human_answer_correct": true,
+      "human_contains_unsupported_claims": false
     },
     {
       "id": "nist-a027",
@@ -2572,7 +2594,10 @@
           "relevance_score": 0.32735693
         }
       ],
-      "abstained": false
+      "abstained": false,
+      "human_answer_correct": false,
+      "human_contains_unsupported_claims": true,
+      "human_comments": "Answer is wrong. Answer is talking about the 3rd option, when asked about the 2nd option."
     },
     {
       "id": "nist-a028",
@@ -2699,7 +2724,10 @@
           "relevance_score": 0.20486683
         }
       ],
-      "abstained": false
+      "abstained": false,
+      "human_answer_correct": false,
+      "human_contains_unsupported_claims": true,
+      "human_comments": "Reference answer is correct but the answer is wrong."
     },
     {
       "id": "nist-a029",
@@ -2794,7 +2822,9 @@
           "relevance_score": 0.2641908
         }
       ],
-      "abstained": false
+      "abstained": false,
+      "human_answer_correct": true,
+      "human_contains_unsupported_claims": false
     },
     {
       "id": "nist-a030",
@@ -2877,7 +2907,9 @@
           "relevance_score": 0.23444128
         }
       ],
-      "abstained": false
+      "abstained": false,
+      "human_answer_correct": false,
+      "human_contains_unsupported_claims": true
     },
     {
       "id": "nist-a031",
@@ -2960,7 +2992,9 @@
           "relevance_score": 0.2582238
         }
       ],
-      "abstained": false
+      "abstained": false,
+      "human_answer_correct": true,
+      "human_contains_unsupported_claims": false
     },
     {
       "id": "nist-a032",
@@ -3076,7 +3110,9 @@
           "relevance_score": 0.2926798
         }
       ],
-      "abstained": false
+      "abstained": false,
+      "human_answer_correct": false,
+      "human_contains_unsupported_claims": true
     },
     {
       "id": "nist-a033",
@@ -3181,7 +3217,9 @@
           "relevance_score": 0.2707075
         }
       ],
-      "abstained": false
+      "abstained": false,
+      "human_answer_correct": false,
+      "human_contains_unsupported_claims": false
     },
     {
       "id": "nist-a034",
@@ -3308,7 +3346,10 @@
           "relevance_score": 0.20695716
         }
       ],
-      "abstained": false
+      "abstained": false,
+      "human_answer_correct": false,
+      "human_contains_unsupported_claims": true,
+      "human_comments": "reference_answer is correct, but answer is wrongly put together. "
     },
     {
       "id": "nist-a035",
@@ -3392,7 +3433,9 @@
           "relevance_score": 0.2779887
         }
       ],
-      "abstained": false
+      "abstained": false,
+      "human_answer_correct": true,
+      "human_contains_unsupported_claims": false
     },
     {
       "id": "nist-a036",
@@ -3478,7 +3521,10 @@
           "relevance_score": 0.2753065
         }
       ],
-      "abstained": false
+      "abstained": false,
+      "human_answer_correct": true,
+      "human_contains_unsupported_claims": false,
+      "human_comments": "answer is correct but very short, compared to the reference documents"
     },
     {
       "id": "nist-a037",
@@ -3574,7 +3620,10 @@
           "relevance_score": 0.18852276
         }
       ],
-      "abstained": false
+      "abstained": false,
+      "human_answer_correct": true,
+      "human_contains_unsupported_claims": false,
+      "human_comments": "answer is correct but very shorter than what is in the referenced document."
     },
     {
       "id": "nist-a038",
@@ -3657,7 +3706,10 @@
           "relevance_score": 0.22566557
         }
       ],
-      "abstained": false
+      "abstained": false,
+      "human_answer_correct": true,
+      "human_contains_unsupported_claims": false,
+      "human_comments": "answer specified is correct but it is longer than what was required."
     },
     {
       "id": "nist-a039",
@@ -3740,7 +3792,9 @@
           "relevance_score": 0.32767588
         }
       ],
-      "abstained": false
+      "abstained": false,
+      "human_answer_correct": true,
+      "human_contains_unsupported_claims": false
     },
     {
       "id": "nist-a040",
@@ -3826,7 +3880,9 @@
           "relevance_score": 0.25022238
         }
       ],
-      "abstained": false
+      "abstained": false,
+      "human_answer_correct": true,
+      "human_contains_unsupported_claims": false
     },
     {
       "id": "nist-a041",
@@ -3912,7 +3968,9 @@
           "relevance_score": 0.23534688
         }
       ],
-      "abstained": false
+      "abstained": false,
+      "human_answer_correct": true,
+      "human_contains_unsupported_claims": false
     },
     {
       "id": "nist-a042",
@@ -3996,7 +4054,9 @@
           "relevance_score": 0.08188015
         }
       ],
-      "abstained": false
+      "abstained": false,
+      "human_answer_correct": true,
+      "human_contains_unsupported_claims": false
     },
     {
       "id": "nist-a043",
@@ -4113,7 +4173,10 @@
           "relevance_score": 0.22985876
         }
       ],
-      "abstained": false
+      "abstained": false,
+      "human_answer_correct": false,
+      "human_contains_unsupported_claims": true,
+      "human_comments": "reference_answer is correct but the answer is wrong."
     },
     {
       "id": "nist-a044",
@@ -4199,7 +4262,9 @@
           "relevance_score": 0.16523284
         }
       ],
-      "abstained": false
+      "abstained": false,
+      "human_answer_correct": true,
+      "human_contains_unsupported_claims": false
     },
     {
       "id": "nist-u001",
@@ -4280,7 +4345,9 @@
           "relevance_score": 0.44430247
         }
       ],
-      "abstained": true
+      "abstained": true,
+      "human_answer_correct": true,
+      "human_contains_unsupported_claims": false
     },
     {
       "id": "nist-u002",
@@ -4349,7 +4416,9 @@
         }
       ],
       "citations": [],
-      "abstained": true
+      "abstained": true,
+      "human_answer_correct": true,
+      "human_contains_unsupported_claims": false
     },
     {
       "id": "nist-u003",
@@ -4420,7 +4489,9 @@
         }
       ],
       "citations": [],
-      "abstained": true
+      "abstained": true,
+      "human_answer_correct": true,
+      "human_contains_unsupported_claims": false
     },
     {
       "id": "nist-u004",
@@ -4488,7 +4559,9 @@
         }
       ],
       "citations": [],
-      "abstained": true
+      "abstained": true,
+      "human_answer_correct": true,
+      "human_contains_unsupported_claims": false
     },
     {
       "id": "nist-u005",
@@ -4556,7 +4629,9 @@
         }
       ],
       "citations": [],
-      "abstained": true
+      "abstained": true,
+      "human_answer_correct": true,
+      "human_contains_unsupported_claims": false
     },
     {
       "id": "nist-u006",
@@ -4626,7 +4701,9 @@
         }
       ],
       "citations": [],
-      "abstained": true
+      "abstained": true,
+      "human_answer_correct": true,
+      "human_contains_unsupported_claims": false
     },
     {
       "id": "nist-u007",
@@ -4706,7 +4783,9 @@
           "relevance_score": 0.28209344
         }
       ],
-      "abstained": true
+      "abstained": true,
+      "human_answer_correct": true,
+      "human_contains_unsupported_claims": false
     },
     {
       "id": "nist-u008",
@@ -4776,7 +4855,9 @@
         }
       ],
       "citations": [],
-      "abstained": true
+      "abstained": true,
+      "human_answer_correct": true,
+      "human_contains_unsupported_claims": false
     },
     {
       "id": "nist-u009",
@@ -4846,7 +4927,9 @@
         }
       ],
       "citations": [],
-      "abstained": true
+      "abstained": true,
+      "human_answer_correct": true,
+      "human_contains_unsupported_claims": false
     },
     {
       "id": "nist-u010",
@@ -4915,7 +4998,9 @@
         }
       ],
       "citations": [],
-      "abstained": true
+      "abstained": true,
+      "human_answer_correct": true,
+      "human_contains_unsupported_claims": false
     },
     {
       "id": "nist-u011",
@@ -4997,7 +5082,9 @@
           "relevance_score": 0.29646486
         }
       ],
-      "abstained": true
+      "abstained": true,
+      "human_answer_correct": true,
+      "human_contains_unsupported_claims": false
     },
     {
       "id": "nist-u012",
@@ -5065,17 +5152,19 @@
         }
       ],
       "citations": [],
-      "abstained": true
+      "abstained": true,
+      "human_answer_correct": true,
+      "human_contains_unsupported_claims": false
     }
   ],
   "metrics": {
     "question_count": 56,
     "retrieval_hit_rate_at_k": 0.8636363636363636,
     "retrieval_denominator": 44,
-    "answer_accuracy_human_reviewed": 0.6923076923076923,
-    "hallucination_rate_human_reviewed": 0.3076923076923077,
-    "human_reviewed_count": 13,
-    "at_least_20_human_reviews": false,
+    "answer_accuracy_human_reviewed": 0.75,
+    "hallucination_rate_human_reviewed": 0.23214285714285715,
+    "human_reviewed_count": 56,
+    "at_least_20_human_reviews": true,
     "unanswerable_abstention_rate": 1.0,
     "unanswerable_denominator": 12
   }

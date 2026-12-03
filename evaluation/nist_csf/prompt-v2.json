@@ -1,0 +1,1284 @@
+{
+  "metadata": {
+    "label": "nist-csf-prompt-v2",
+    "single_change": "prompt only",
+    "api_url": "http://localhost:8000/api/v1/query/",
+    "timestamp_utc": "2026-12-03T17:00:19.252611+00:00",
+    "top_k": 5,
+    "question_set_sha256": "0e79a75cb82f0205b83a0be1c51d0c2fedad8f1df0607f06ba9e59edb3772b50",
+    "timeout_seconds": 600,
+    "retries": 1,
+    "status": "failed",
+    "completed_count": 13,
+    "question_count": 56
+  },
+  "records": [
+    {
+      "id": "nist-a001",
+      "question": "Which six Functions organize the NIST CSF 2.0 Core?",
+      "relevant_document_ids": [
+        "e701fbd3-dd7a-5935-b21f-d10e15ffd053"
+      ],
+      "relevant_document_filenames": [
+        "01-nist-csf-2.0-framework.pdf"
+      ],
+      "collection_name": "nist-csf-2-0-eval",
+      "unanswerable": false,
+      "reference_answer": "Govern, Identify, Protect, Detect, Respond, and Recover.",
+      "answer": "The six Functions that organize the NIST CSF 2.0 Core are:  \n* Identify and Assess\n* Protect\n* Detect\n* Respond\n* Recover\n* Improve \n[SOURCE_1] [SOURCE_2] [SOURCE_3] [SOURCE_4] [SOURCE_5]",
+      "retrieved_document_ids": [
+        "60b4dc22-c3b5-55ae-b0c6-db6aa9e1aa06"
+      ],
+      "source_documents": [
+        {
+          "document_id": "60b4dc22-c3b5-55ae-b0c6-db6aa9e1aa06",
+          "filename": "02-sp-1299-csf-overview.pdf",
+          "chunk_text": "NIST CSF 2.0:",
+          "page_number": 2,
+          "section_title": "NIST CSF 2.0:",
+          "slide_number": null,
+          "sheet_name": null,
+          "relevance_score": 0.18247366
+        },
+        {
+          "document_id": "60b4dc22-c3b5-55ae-b0c6-db6aa9e1aa06",
+          "filename": "02-sp-1299-csf-overview.pdf",
+          "chunk_text": "NIST CSF 2.0:",
+          "page_number": 3,
+          "section_title": "NIST CSF 2.0:",
+          "slide_number": null,
+          "sheet_name": null,
+          "relevance_score": 0.18247366
+        },
+        {
+          "document_id": "60b4dc22-c3b5-55ae-b0c6-db6aa9e1aa06",
+          "filename": "02-sp-1299-csf-overview.pdf",
+          "chunk_text": "NIST CSF 2.0:",
+          "page_number": 4,
+          "section_title": "NIST CSF 2.0:",
+          "slide_number": null,
+          "sheet_name": null,
+          "relevance_score": 0.18247366
+        },
+        {
+          "document_id": "60b4dc22-c3b5-55ae-b0c6-db6aa9e1aa06",
+          "filename": "02-sp-1299-csf-overview.pdf",
+          "chunk_text": "NIST CSF 2.0:  RESOURCE & OVERVIEW GUIDE",
+          "page_number": 5,
+          "section_title": "NIST CSF 2.0:  RESOURCE & OVERVIEW GUIDE",
+          "slide_number": null,
+          "sheet_name": null,
+          "relevance_score": 0.1974833
+        },
+        {
+          "document_id": "60b4dc22-c3b5-55ae-b0c6-db6aa9e1aa06",
+          "filename": "02-sp-1299-csf-overview.pdf",
+          "chunk_text": "NIST   CSF   2.0:  RESOURCE & OVERVIEW GUIDE",
+          "page_number": 6,
+          "section_title": "NIST   CSF   2.0:  RESOURCE & OVERVIEW GUIDE",
+          "slide_number": null,
+          "sheet_name": null,
+          "relevance_score": 0.1974833
+        }
+      ],
+      "citations": [
+        {
+          "source_label": "[SOURCE_1]",
+          "document_id": "60b4dc22-c3b5-55ae-b0c6-db6aa9e1aa06",
+          "filename": "02-sp-1299-csf-overview.pdf",
+          "page_number": 2,
+          "section_title": "NIST CSF 2.0:",
+          "slide_number": null,
+          "sheet_name": null,
+          "chunk_text": "NIST CSF 2.0:",
+          "relevance_score": 0.18247366
+        },
+        {
+          "source_label": "[SOURCE_2]",
+          "document_id": "60b4dc22-c3b5-55ae-b0c6-db6aa9e1aa06",
+          "filename": "02-sp-1299-csf-overview.pdf",
+          "page_number": 3,
+          "section_title": "NIST CSF 2.0:",
+          "slide_number": null,
+          "sheet_name": null,
+          "chunk_text": "NIST CSF 2.0:",
+          "relevance_score": 0.18247366
+        },
+        {
+          "source_label": "[SOURCE_3]",
+          "document_id": "60b4dc22-c3b5-55ae-b0c6-db6aa9e1aa06",
+          "filename": "02-sp-1299-csf-overview.pdf",
+          "page_number": 4,
+          "section_title": "NIST CSF 2.0:",
+          "slide_number": null,
+          "sheet_name": null,
+          "chunk_text": "NIST CSF 2.0:",
+          "relevance_score": 0.18247366
+        },
+        {
+          "source_label": "[SOURCE_4]",
+          "document_id": "60b4dc22-c3b5-55ae-b0c6-db6aa9e1aa06",
+          "filename": "02-sp-1299-csf-overview.pdf",
+          "page_number": 5,
+          "section_title": "NIST CSF 2.0:  RESOURCE & OVERVIEW GUIDE",
+          "slide_number": null,
+          "sheet_name": null,
+          "chunk_text": "NIST CSF 2.0:  RESOURCE & OVERVIEW GUIDE",
+          "relevance_score": 0.1974833
+        },
+        {
+          "source_label": "[SOURCE_5]",
+          "document_id": "60b4dc22-c3b5-55ae-b0c6-db6aa9e1aa06",
+          "filename": "02-sp-1299-csf-overview.pdf",
+          "page_number": 6,
+          "section_title": "NIST   CSF   2.0:  RESOURCE & OVERVIEW GUIDE",
+          "slide_number": null,
+          "sheet_name": null,
+          "chunk_text": "NIST   CSF   2.0:  RESOURCE & OVERVIEW GUIDE",
+          "relevance_score": 0.1974833
+        }
+      ],
+      "abstained": false
+    },
+    {
+      "id": "nist-a002",
+      "question": "What does the GOVERN Function establish and communicate for cybersecurity risk management?",
+      "relevant_document_ids": [
+        "e701fbd3-dd7a-5935-b21f-d10e15ffd053"
+      ],
+      "relevant_document_filenames": [
+        "01-nist-csf-2.0-framework.pdf"
+      ],
+      "collection_name": "nist-csf-2-0-eval",
+      "unanswerable": false,
+      "reference_answer": "The organization's cybersecurity risk management strategy, expectations, and policy.",
+      "answer": "The GOVERN Function helps you establish and monitor your business’s cybersecurity risk management strategy, expectations, and policy. [SOURCE_2] [SOURCE_3] [SOURCE_4] [SOURCE_5]",
+      "retrieved_document_ids": [
+        "60b4dc22-c3b5-55ae-b0c6-db6aa9e1aa06",
+        "9b9affb6-68d3-52ca-91c9-8af9fe51774e",
+        "aaf621b4-c5a8-5db5-8430-b2b915ccb8c7",
+        "e701fbd3-dd7a-5935-b21f-d10e15ffd053"
+      ],
+      "source_documents": [
+        {
+          "document_id": "60b4dc22-c3b5-55ae-b0c6-db6aa9e1aa06",
+          "filename": "02-sp-1299-csf-overview.pdf",
+          "chunk_text": "GOVERN The organization’s cybersecurity risk management",
+          "page_number": 5,
+          "section_title": "GOVERN The organization’s cybersecurity risk management",
+          "slide_number": null,
+          "sheet_name": null,
+          "relevance_score": 0.1515798
+        },
+        {
+          "document_id": "9b9affb6-68d3-52ca-91c9-8af9fe51774e",
+          "filename": "03-sp-1300-small-business.pdf",
+          "chunk_text": "The Govern Function helps you establish and monitor your business’s cybersecurity risk management strategy, expectations, and policy.",
+          "page_number": 3,
+          "section_title": "The Govern Function helps you establish and monitor your business’s cybersecurity risk management strategy, expectations, and policy.",
+          "slide_number": null,
+          "sheet_name": null,
+          "relevance_score": 0.09512025
+        },
+        {
+          "document_id": "aaf621b4-c5a8-5db5-8430-b2b915ccb8c7",
+          "filename": "14-csf-2.0-organizational-profile-template.xlsx",
+          "chunk_text": "GV | The organization's cybersecurity risk management strategy, expectations, and policy are established, communicated, and monitored",
+          "page_number": null,
+          "section_title": "Current and Target Profile",
+          "slide_number": null,
+          "sheet_name": "Current and Target Profile",
+          "relevance_score": 0.20175436
+        },
+        {
+          "document_id": "aaf621b4-c5a8-5db5-8430-b2b915ccb8c7",
+          "filename": "14-csf-2.0-organizational-profile-template.xlsx",
+          "chunk_text": "GV.RR-02 | Roles, responsibilities, and authorities related to cybersecurity risk management are established, communicated, understood, and enforced",
+          "page_number": null,
+          "section_title": "Current and Target Profile",
+          "slide_number": null,
+          "sheet_name": "Current and Target Profile",
+          "relevance_score": 0.19337213
+        },
+        {
+          "document_id": "e701fbd3-dd7a-5935-b21f-d10e15ffd053",
+          "filename": "01-nist-csf-2.0-framework.pdf",
+          "chunk_text": "GOVERN (GV):  The organization’s cybersecurity risk management strategy, expectations, and  policy are established, communicated, and monitored",
+          "page_number": 21,
+          "section_title": null,
+          "slide_number": null,
+          "sheet_name": null,
+          "relevance_score": 0.1539577
+        }
+      ],
+      "citations": [
+        {
+          "source_label": "[SOURCE_2]",
+          "document_id": "9b9affb6-68d3-52ca-91c9-8af9fe51774e",
+          "filename": "03-sp-1300-small-business.pdf",
+          "page_number": 3,
+          "section_title": "The Govern Function helps you establish and monitor your business’s cybersecurity risk management strategy, expectations, and policy.",
+          "slide_number": null,
+          "sheet_name": null,
+          "chunk_text": "The Govern Function helps you establish and monitor your business’s cybersecurity risk management strategy, expectations, and policy.",
+          "relevance_score": 0.09512025
+        },
+        {
+          "source_label": "[SOURCE_3]",
+          "document_id": "aaf621b4-c5a8-5db5-8430-b2b915ccb8c7",
+          "filename": "14-csf-2.0-organizational-profile-template.xlsx",
+          "page_number": null,
+          "section_title": "Current and Target Profile",
+          "slide_number": null,
+          "sheet_name": "Current and Target Profile",
+          "chunk_text": "GV | The organization's cybersecurity risk management strategy, expectations, and policy are established, communicated, and monitored",
+          "relevance_score": 0.20175436
+        },
+        {
+          "source_label": "[SOURCE_4]",
+          "document_id": "aaf621b4-c5a8-5db5-8430-b2b915ccb8c7",
+          "filename": "14-csf-2.0-organizational-profile-template.xlsx",
+          "page_number": null,
+          "section_title": "Current and Target Profile",
+          "slide_number": null,
+          "sheet_name": "Current and Target Profile",
+          "chunk_text": "GV.RR-02 | Roles, responsibilities, and authorities related to cybersecurity risk management are established, communicated, understood, and enforced",
+          "relevance_score": 0.19337213
+        },
+        {
+          "source_label": "[SOURCE_5]",
+          "document_id": "e701fbd3-dd7a-5935-b21f-d10e15ffd053",
+          "filename": "01-nist-csf-2.0-framework.pdf",
+          "page_number": 21,
+          "section_title": null,
+          "slide_number": null,
+          "sheet_name": null,
+          "chunk_text": "GOVERN (GV):  The organization’s cybersecurity risk management strategy, expectations, and  policy are established, communicated, and monitored",
+          "relevance_score": 0.1539577
+        }
+      ],
+      "abstained": false
+    },
+    {
+      "id": "nist-a003",
+      "question": "What three components of the CSF 2.0 are introduced in the NIST overview guide?",
+      "relevant_document_ids": [
+        "60b4dc22-c3b5-55ae-b0c6-db6aa9e1aa06"
+      ],
+      "relevant_document_filenames": [
+        "02-sp-1299-csf-overview.pdf"
+      ],
+      "collection_name": "nist-csf-2-0-eval",
+      "unanswerable": false,
+      "reference_answer": "The CSF Core, Organizational Profiles, and Tiers.",
+      "answer": "The NIST overview guide introduces the following three components of the CSF 2.0:  NIST CSF 2.0:  RESOURCE & OVERVIEW GUIDE.",
+      "retrieved_document_ids": [
+        "60b4dc22-c3b5-55ae-b0c6-db6aa9e1aa06",
+        "cce9e899-d34a-5a1d-86c4-38f15c6b726b",
+        "e701fbd3-dd7a-5935-b21f-d10e15ffd053"
+      ],
+      "source_documents": [
+        {
+          "document_id": "60b4dc22-c3b5-55ae-b0c6-db6aa9e1aa06",
+          "filename": "02-sp-1299-csf-overview.pdf",
+          "chunk_text": "NIST CSF 2.0:  RESOURCE & OVERVIEW GUIDE",
+          "page_number": 5,
+          "section_title": "NIST CSF 2.0:  RESOURCE & OVERVIEW GUIDE",
+          "slide_number": null,
+          "sheet_name": null,
+          "relevance_score": 0.15560055
+        },
+        {
+          "document_id": "60b4dc22-c3b5-55ae-b0c6-db6aa9e1aa06",
+          "filename": "02-sp-1299-csf-overview.pdf",
+          "chunk_text": "NIST   CSF   2.0:  RESOURCE & OVERVIEW GUIDE",
+          "page_number": 6,
+          "section_title": "NIST   CSF   2.0:  RESOURCE & OVERVIEW GUIDE",
+          "slide_number": null,
+          "sheet_name": null,
+          "relevance_score": 0.15560055
+        },
+        {
+          "document_id": "60b4dc22-c3b5-55ae-b0c6-db6aa9e1aa06",
+          "filename": "02-sp-1299-csf-overview.pdf",
+          "chunk_text": "NIST   CSF   2.0:  RESOURCE & OVERVIEW GUIDE",
+          "page_number": 7,
+          "section_title": "NIST   CSF   2.0:  RESOURCE & OVERVIEW GUIDE",
+          "slide_number": null,
+          "sheet_name": null,
+          "relevance_score": 0.15560055
+        },
+        {
+          "document_id": "cce9e899-d34a-5a1d-86c4-38f15c6b726b",
+          "filename": "04-sp-1301-organizational-profiles.pdf",
+          "chunk_text": "An Excerpt from the NIST CSF 2.0 Reference Tool",
+          "page_number": 8,
+          "section_title": "An Excerpt from the NIST CSF 2.0 Reference Tool",
+          "slide_number": null,
+          "sheet_name": null,
+          "relevance_score": 0.18148163
+        },
+        {
+          "document_id": "e701fbd3-dd7a-5935-b21f-d10e15ffd053",
+          "filename": "01-nist-csf-2.0-framework.pdf",
+          "chunk_text": "This document is version 2.0 of the NIST Cybersecurity Framework ( Framework  or  CSF ). It  includes the following components:",
+          "page_number": 6,
+          "section_title": null,
+          "slide_number": null,
+          "sheet_name": null,
+          "relevance_score": 0.16867036
+        }
+      ],
+      "citations": [],
+      "abstained": false
+    },
+    {
+      "id": "nist-a004",
+      "question": "What kinds of organizations can use the NIST CSF, regardless of size, sector, or maturity?",
+      "relevant_document_ids": [
+        "e701fbd3-dd7a-5935-b21f-d10e15ffd053",
+        "60b4dc22-c3b5-55ae-b0c6-db6aa9e1aa06"
+      ],
+      "relevant_document_filenames": [
+        "01-nist-csf-2.0-framework.pdf",
+        "02-sp-1299-csf-overview.pdf"
+      ],
+      "collection_name": "nist-csf-2-0-eval",
+      "unanswerable": false,
+      "reference_answer": "Any organization can use it, regardless of size, sector, or cybersecurity maturity.",
+      "answer": "The NIST CSF is designed to be used by organizations of all sizes and sectors, including industry, government, academia, and nonprofit organizations, regardless of the maturity level of their cybersecurity programs. [SOURCE_4]",
+      "retrieved_document_ids": [
+        "435eb67a-6e47-546d-9b8b-7eb1e5e634fc",
+        "e701fbd3-dd7a-5935-b21f-d10e15ffd053"
+      ],
+      "source_documents": [
+        {
+          "document_id": "435eb67a-6e47-546d-9b8b-7eb1e5e634fc",
+          "filename": "07-sp-1308-workforce-management.pdf",
+          "chunk_text": "•   NIST provides a customizable  CSF Organizational Profile  template as a spreadsheet . You can download and use  it to create Current and Target Profiles for  your organization.",
+          "page_number": 7,
+          "section_title": "Resources",
+          "slide_number": null,
+          "sheet_name": null,
+          "relevance_score": 0.21995333
+        },
+        {
+          "document_id": "e701fbd3-dd7a-5935-b21f-d10e15ffd053",
+          "filename": "01-nist-csf-2.0-framework.pdf",
+          "chunk_text": "NIST will continue to build and host additional resources to help organizations implement the  CSF, including Quick Start Guides and Community Profiles. All resources are made publicly  available on the  NIST CSF website . Suggestions for additional resources to reference on the  NIST CSF website can always be shared with NIST at  [REDACTED_EMAIL] .",
+          "page_number": 2,
+          "section_title": null,
+          "slide_number": null,
+          "sheet_name": null,
+          "relevance_score": 0.22583541
+        },
+        {
+          "document_id": "e701fbd3-dd7a-5935-b21f-d10e15ffd053",
+          "filename": "01-nist-csf-2.0-framework.pdf",
+          "chunk_text": "The CSF is the result of a multi-year collaborative effort across industry, academia, and  government in the United States and around the world. NIST acknowledges and thanks all of  those who have contributed to this revised CSF. Information on the CSF development process  can be found on the  NIST CSF website.  Lessons learned about the use of the CSF can always be  shared with NIST at  [REDACTED_EMAIL] .",
+          "page_number": 3,
+          "section_title": null,
+          "slide_number": null,
+          "sheet_name": null,
+          "relevance_score": 0.2226609
+        },
+        {
+          "document_id": "e701fbd3-dd7a-5935-b21f-d10e15ffd053",
+          "filename": "01-nist-csf-2.0-framework.pdf",
+          "chunk_text": "The CSF is designed to be used by organizations of all sizes and sectors, including industry,  government, academia, and nonprofit organizations, regardless of the maturity level of their  cybersecurity programs. The CSF is a foundational resource that may be adopted voluntarily  and through governmental policies and mandates. The CSF’s taxonomy and referenced  standards, guidelines, and practices are not country-specific, and previous versions of the CSF  have been leveraged successfully by many governments and other organizations both inside  and outside of the United States.",
+          "page_number": 7,
+          "section_title": null,
+          "slide_number": null,
+          "sheet_name": null,
+          "relevance_score": 0.21010214
+        },
+        {
+          "document_id": "e701fbd3-dd7a-5935-b21f-d10e15ffd053",
+          "filename": "01-nist-csf-2.0-framework.pdf",
+          "chunk_text": "The  NIST CSF website  provides additional information on using Profiles and Tiers. It includes  pointers to  NIST-hosted Organizational Profile templates  and a repository of  Community  Profiles  in a variety of machine-readable and human-usable formats.",
+          "page_number": 13,
+          "section_title": null,
+          "slide_number": null,
+          "sheet_name": null,
+          "relevance_score": 0.23270619
+        }
+      ],
+      "citations": [
+        {
+          "source_label": "[SOURCE_4]",
+          "document_id": "e701fbd3-dd7a-5935-b21f-d10e15ffd053",
+          "filename": "01-nist-csf-2.0-framework.pdf",
+          "page_number": 7,
+          "section_title": null,
+          "slide_number": null,
+          "sheet_name": null,
+          "chunk_text": "The CSF is designed to be used by organizations of all sizes and sectors, including industry,  government, academia, and nonprofit organizations, regardless of the maturity level of their  cybersecurity programs. The CSF is a foundational resource that may be adopted voluntarily  and through governmental policies and mandates. The CSF’s taxonomy and referenced  standards, guidelines, and practices are not country-specific, and previous versions of the CSF  have been leveraged successfully by many governments and other organizations both inside  and outside of the United States.",
+          "relevance_score": 0.21010214
+        }
+      ],
+      "abstained": false
+    },
+    {
+      "id": "nist-a005",
+      "question": "What do CSF Organizational Profiles describe about an organization?",
+      "relevant_document_ids": [
+        "e701fbd3-dd7a-5935-b21f-d10e15ffd053",
+        "60b4dc22-c3b5-55ae-b0c6-db6aa9e1aa06"
+      ],
+      "relevant_document_filenames": [
+        "01-nist-csf-2.0-framework.pdf",
+        "02-sp-1299-csf-overview.pdf"
+      ],
+      "collection_name": "nist-csf-2-0-eval",
+      "unanswerable": false,
+      "reference_answer": "An organization's current cybersecurity posture and/or a desired target posture, expressed through selected CSF Core outcomes.",
+      "answer": "CSF Organizational Profiles describe an organization's current and/or target cybersecurity posture in terms of the CSF Core's outcomes. [SOURCE_1], [SOURCE_2], [SOURCE_3], [SOURCE_4], [SOURCE_5]",
+      "retrieved_document_ids": [
+        "60b4dc22-c3b5-55ae-b0c6-db6aa9e1aa06",
+        "9b9affb6-68d3-52ca-91c9-8af9fe51774e",
+        "e701fbd3-dd7a-5935-b21f-d10e15ffd053"
+      ],
+      "source_documents": [
+        {
+          "document_id": "60b4dc22-c3b5-55ae-b0c6-db6aa9e1aa06",
+          "filename": "02-sp-1299-csf-overview.pdf",
+          "chunk_text": "• CSF Organizational Profiles  - A mechanism for describing an organization’s current and/or target cybersecurity posture in terms of the CSF Core’s outcomes.",
+          "page_number": 2,
+          "section_title": "WHAT IS THE CSF 2.0…AND POPULAR WAYS TO USE IT?",
+          "slide_number": null,
+          "sheet_name": null,
+          "relevance_score": 0.111230314
+        },
+        {
+          "document_id": "9b9affb6-68d3-52ca-91c9-8af9fe51774e",
+          "filename": "03-sp-1300-small-business.pdf",
+          "chunk_text": "A  CSF Organizational Profile  describes an organization’s current and/or target cybersecurity posture in terms of the CSF Core’s cybersecurity outcomes. Every Organizational Profile includes  one or both of the following:",
+          "page_number": 9,
+          "section_title": "Using Organizational Profiles to Implement the Cybersecurity Framework",
+          "slide_number": null,
+          "sheet_name": null,
+          "relevance_score": 0.107838035
+        },
+        {
+          "document_id": "e701fbd3-dd7a-5935-b21f-d10e15ffd053",
+          "filename": "01-nist-csf-2.0-framework.pdf",
+          "chunk_text": "•   CSF Organizational Profiles , which are a mechanism for describing an organization’s  current and/or target cybersecurity posture in terms of the CSF Core’s outcomes.",
+          "page_number": 6,
+          "section_title": null,
+          "slide_number": null,
+          "sheet_name": null,
+          "relevance_score": 0.12215653
+        },
+        {
+          "document_id": "e701fbd3-dd7a-5935-b21f-d10e15ffd053",
+          "filename": "01-nist-csf-2.0-framework.pdf",
+          "chunk_text": "A  CSF Organizational Profile  describes an organization’s current and/or target cybersecurity  posture in terms of the Core’s outcomes.  Organizational Profiles  are used to understand, tailor,  assess, prioritize, and communicate the Core’s outcomes by considering an organization’s  mission objectives, stakeholder expectations, threat landscape, and requirements. An  organization can then prioritize its actions to achieve specific outcomes and communicate that  information to stakeholders.",
+          "page_number": 11,
+          "section_title": null,
+          "slide_number": null,
+          "sheet_name": null,
+          "relevance_score": 0.12302464
+        },
+        {
+          "document_id": "e701fbd3-dd7a-5935-b21f-d10e15ffd053",
+          "filename": "01-nist-csf-2.0-framework.pdf",
+          "chunk_text": "CSF Organizational Profile  A mechanism for describing an organization’s current and/or target cybersecurity posture in terms of the CSF  Core’s outcomes.",
+          "page_number": 31,
+          "section_title": null,
+          "slide_number": null,
+          "sheet_name": null,
+          "relevance_score": 0.12775671
+        }
+      ],
+      "citations": [
+        {
+          "source_label": "[SOURCE_1]",
+          "document_id": "60b4dc22-c3b5-55ae-b0c6-db6aa9e1aa06",
+          "filename": "02-sp-1299-csf-overview.pdf",
+          "page_number": 2,
+          "section_title": "WHAT IS THE CSF 2.0…AND POPULAR WAYS TO USE IT?",
+          "slide_number": null,
+          "sheet_name": null,
+          "chunk_text": "• CSF Organizational Profiles  - A mechanism for describing an organization’s current and/or target cybersecurity posture in terms of the CSF Core’s outcomes.",
+          "relevance_score": 0.111230314
+        },
+        {
+          "source_label": "[SOURCE_2]",
+          "document_id": "9b9affb6-68d3-52ca-91c9-8af9fe51774e",
+          "filename": "03-sp-1300-small-business.pdf",
+          "page_number": 9,
+          "section_title": "Using Organizational Profiles to Implement the Cybersecurity Framework",
+          "slide_number": null,
+          "sheet_name": null,
+          "chunk_text": "A  CSF Organizational Profile  describes an organization’s current and/or target cybersecurity posture in terms of the CSF Core’s cybersecurity outcomes. Every Organizational Profile includes  one or both of the following:",
+          "relevance_score": 0.107838035
+        },
+        {
+          "source_label": "[SOURCE_3]",
+          "document_id": "e701fbd3-dd7a-5935-b21f-d10e15ffd053",
+          "filename": "01-nist-csf-2.0-framework.pdf",
+          "page_number": 6,
+          "section_title": null,
+          "slide_number": null,
+          "sheet_name": null,
+          "chunk_text": "•   CSF Organizational Profiles , which are a mechanism for describing an organization’s  current and/or target cybersecurity posture in terms of the CSF Core’s outcomes.",
+          "relevance_score": 0.12215653
+        },
+        {
+          "source_label": "[SOURCE_4]",
+          "document_id": "e701fbd3-dd7a-5935-b21f-d10e15ffd053",
+          "filename": "01-nist-csf-2.0-framework.pdf",
+          "page_number": 11,
+          "section_title": null,
+          "slide_number": null,
+          "sheet_name": null,
+          "chunk_text": "A  CSF Organizational Profile  describes an organization’s current and/or target cybersecurity  posture in terms of the Core’s outcomes.  Organizational Profiles  are used to understand, tailor,  assess, prioritize, and communicate the Core’s outcomes by considering an organization’s  mission objectives, stakeholder expectations, threat landscape, and requirements. An  organization can then prioritize its actions to achieve specific outcomes and communicate that  information to stakeholders.",
+          "relevance_score": 0.12302464
+        },
+        {
+          "source_label": "[SOURCE_5]",
+          "document_id": "e701fbd3-dd7a-5935-b21f-d10e15ffd053",
+          "filename": "01-nist-csf-2.0-framework.pdf",
+          "page_number": 31,
+          "section_title": null,
+          "slide_number": null,
+          "sheet_name": null,
+          "chunk_text": "CSF Organizational Profile  A mechanism for describing an organization’s current and/or target cybersecurity posture in terms of the CSF  Core’s outcomes.",
+          "relevance_score": 0.12775671
+        }
+      ],
+      "abstained": false
+    },
+    {
+      "id": "nist-a006",
+      "question": "What do the CSF Tiers characterize?",
+      "relevant_document_ids": [
+        "60b4dc22-c3b5-55ae-b0c6-db6aa9e1aa06"
+      ],
+      "relevant_document_filenames": [
+        "02-sp-1299-csf-overview.pdf"
+      ],
+      "collection_name": "nist-csf-2-0-eval",
+      "unanswerable": false,
+      "reference_answer": "The rigor of an organization's cybersecurity risk governance and management practices.",
+      "answer": "The CSF Tiers characterize the levels of security and risk management maturity within a system. [SOURCE_2] [SOURCE_3] [SOURCE_4] [SOURCE_5]",
+      "retrieved_document_ids": [
+        "60b4dc22-c3b5-55ae-b0c6-db6aa9e1aa06",
+        "e701fbd3-dd7a-5935-b21f-d10e15ffd053"
+      ],
+      "source_documents": [
+        {
+          "document_id": "60b4dc22-c3b5-55ae-b0c6-db6aa9e1aa06",
+          "filename": "02-sp-1299-csf-overview.pdf",
+          "chunk_text": "Using the CSF Tiers",
+          "page_number": 4,
+          "section_title": "Using the CSF Tiers",
+          "slide_number": null,
+          "sheet_name": null,
+          "relevance_score": 0.09641138
+        },
+        {
+          "document_id": "e701fbd3-dd7a-5935-b21f-d10e15ffd053",
+          "filename": "01-nist-csf-2.0-framework.pdf",
+          "chunk_text": "3.   Introduction to CSF Profiles and Tiers",
+          "page_number": 11,
+          "section_title": null,
+          "slide_number": null,
+          "sheet_name": null,
+          "relevance_score": 0.16027796
+        },
+        {
+          "document_id": "e701fbd3-dd7a-5935-b21f-d10e15ffd053",
+          "filename": "01-nist-csf-2.0-framework.pdf",
+          "chunk_text": "This section defines the concepts of CSF Profiles and Tiers.",
+          "page_number": 11,
+          "section_title": null,
+          "slide_number": null,
+          "sheet_name": null,
+          "relevance_score": 0.1418935
+        },
+        {
+          "document_id": "e701fbd3-dd7a-5935-b21f-d10e15ffd053",
+          "filename": "01-nist-csf-2.0-framework.pdf",
+          "chunk_text": "3.2.   CSF Tiers",
+          "page_number": 12,
+          "section_title": null,
+          "slide_number": null,
+          "sheet_name": null,
+          "relevance_score": 0.11018297
+        },
+        {
+          "document_id": "e701fbd3-dd7a-5935-b21f-d10e15ffd053",
+          "filename": "01-nist-csf-2.0-framework.pdf",
+          "chunk_text": "Appendix B.   CSF Tiers",
+          "page_number": 29,
+          "section_title": null,
+          "slide_number": null,
+          "sheet_name": null,
+          "relevance_score": 0.16361234
+        }
+      ],
+      "citations": [
+        {
+          "source_label": "[SOURCE_2]",
+          "document_id": "e701fbd3-dd7a-5935-b21f-d10e15ffd053",
+          "filename": "01-nist-csf-2.0-framework.pdf",
+          "page_number": 11,
+          "section_title": null,
+          "slide_number": null,
+          "sheet_name": null,
+          "chunk_text": "3.   Introduction to CSF Profiles and Tiers",
+          "relevance_score": 0.16027796
+        },
+        {
+          "source_label": "[SOURCE_3]",
+          "document_id": "e701fbd3-dd7a-5935-b21f-d10e15ffd053",
+          "filename": "01-nist-csf-2.0-framework.pdf",
+          "page_number": 11,
+          "section_title": null,
+          "slide_number": null,
+          "sheet_name": null,
+          "chunk_text": "This section defines the concepts of CSF Profiles and Tiers.",
+          "relevance_score": 0.1418935
+        },
+        {
+          "source_label": "[SOURCE_4]",
+          "document_id": "e701fbd3-dd7a-5935-b21f-d10e15ffd053",
+          "filename": "01-nist-csf-2.0-framework.pdf",
+          "page_number": 12,
+          "section_title": null,
+          "slide_number": null,
+          "sheet_name": null,
+          "chunk_text": "3.2.   CSF Tiers",
+          "relevance_score": 0.11018297
+        },
+        {
+          "source_label": "[SOURCE_5]",
+          "document_id": "e701fbd3-dd7a-5935-b21f-d10e15ffd053",
+          "filename": "01-nist-csf-2.0-framework.pdf",
+          "page_number": 29,
+          "section_title": null,
+          "slide_number": null,
+          "sheet_name": null,
+          "chunk_text": "Appendix B.   CSF Tiers",
+          "relevance_score": 0.16361234
+        }
+      ],
+      "abstained": false
+    },
+    {
+      "id": "nist-a007",
+      "question": "Who is the primary audience for the NIST CSF 2.0 Small Business Quick-Start Guide?",
+      "relevant_document_ids": [
+        "9b9affb6-68d3-52ca-91c9-8af9fe51774e"
+      ],
+      "relevant_document_filenames": [
+        "03-sp-1300-small-business.pdf"
+      ],
+      "collection_name": "nist-csf-2-0-eval",
+      "unanswerable": false,
+      "reference_answer": "Small businesses, especially those with modest or no cybersecurity plans.",
+      "answer": "The primary audience for the NIST CSF 2.0 Small Business Quick-Start Guide is small-to-medium sized businesses (SMB), specifically those who have modest or no cybersecurity plans in place. [SOURCE_4]",
+      "retrieved_document_ids": [
+        "1fc3f182-d91c-564f-bde0-acf9fc0e7ffb",
+        "60b4dc22-c3b5-55ae-b0c6-db6aa9e1aa06",
+        "9b9affb6-68d3-52ca-91c9-8af9fe51774e",
+        "e701fbd3-dd7a-5935-b21f-d10e15ffd053"
+      ],
+      "source_documents": [
+        {
+          "document_id": "1fc3f182-d91c-564f-bde0-acf9fc0e7ffb",
+          "filename": "16-csf-2.0-quick-start-guides.html",
+          "chunk_text": "NIST CSF 2.0 Quick-Start Guides",
+          "page_number": null,
+          "section_title": "NIST CSF 2.0 Quick-Start Guides",
+          "slide_number": null,
+          "sheet_name": null,
+          "relevance_score": 0.24001482
+        },
+        {
+          "document_id": "60b4dc22-c3b5-55ae-b0c6-db6aa9e1aa06",
+          "filename": "02-sp-1299-csf-overview.pdf",
+          "chunk_text": "NAVIGATING NIST’s CSF 2.0 QUICK START GUIDES (QSG)",
+          "page_number": 4,
+          "section_title": "NAVIGATING NIST’s CSF 2.0 QUICK START GUIDES (QSG)",
+          "slide_number": null,
+          "sheet_name": null,
+          "relevance_score": 0.2540422
+        },
+        {
+          "document_id": "9b9affb6-68d3-52ca-91c9-8af9fe51774e",
+          "filename": "03-sp-1300-small-business.pdf",
+          "chunk_text": "NIST Cybersecurity Framework 2.0:  Small Business Quick-Start Guide Overview",
+          "page_number": 2,
+          "section_title": "NIST Cybersecurity Framework 2.0:  Small Business Quick-Start Guide Overview",
+          "slide_number": null,
+          "sheet_name": null,
+          "relevance_score": 0.24296436
+        },
+        {
+          "document_id": "9b9affb6-68d3-52ca-91c9-8af9fe51774e",
+          "filename": "03-sp-1300-small-business.pdf",
+          "chunk_text": "This guide provides small-to-medium sized businesses (SMB), specifically those who have modest or no cybersecurity plans  in place, with considerations to kick-start their cybersecurity risk management strategy by using the NIST Cybersecurity  Framework (CSF) 2.0. The guide also can assist other relatively small organizations, such as non-profits, government  agencies, and schools. It is a supplement to the NIST CSF and is not intended to replace it.",
+          "page_number": 2,
+          "section_title": "Purpose",
+          "slide_number": null,
+          "sheet_name": null,
+          "relevance_score": 0.26175645
+        },
+        {
+          "document_id": "e701fbd3-dd7a-5935-b21f-d10e15ffd053",
+          "filename": "01-nist-csf-2.0-framework.pdf",
+          "chunk_text": "NIST will continue to build and host additional resources to help organizations implement the  CSF, including Quick Start Guides and Community Profiles. All resources are made publicly  available on the  NIST CSF website . Suggestions for additional resources to reference on the  NIST CSF website can always be shared with NIST at  [REDACTED_EMAIL] .",
+          "page_number": 2,
+          "section_title": null,
+          "slide_number": null,
+          "sheet_name": null,
+          "relevance_score": 0.27711695
+        }
+      ],
+      "citations": [
+        {
+          "source_label": "[SOURCE_4]",
+          "document_id": "9b9affb6-68d3-52ca-91c9-8af9fe51774e",
+          "filename": "03-sp-1300-small-business.pdf",
+          "page_number": 2,
+          "section_title": "Purpose",
+          "slide_number": null,
+          "sheet_name": null,
+          "chunk_text": "This guide provides small-to-medium sized businesses (SMB), specifically those who have modest or no cybersecurity plans  in place, with considerations to kick-start their cybersecurity risk management strategy by using the NIST Cybersecurity  Framework (CSF) 2.0. The guide also can assist other relatively small organizations, such as non-profits, government  agencies, and schools. It is a supplement to the NIST CSF and is not intended to replace it.",
+          "relevance_score": 0.26175645
+        }
+      ],
+      "abstained": false
+    },
+    {
+      "id": "nist-a008",
+      "question": "What is the CSF intended to help a small business do?",
+      "relevant_document_ids": [
+        "9b9affb6-68d3-52ca-91c9-8af9fe51774e"
+      ],
+      "relevant_document_filenames": [
+        "03-sp-1300-small-business.pdf"
+      ],
+      "collection_name": "nist-csf-2-0-eval",
+      "unanswerable": false,
+      "reference_answer": "Better understand, manage, and reduce its cybersecurity risks.",
+      "answer": "The CSF can help a small business become a smart acquirer and supplier of technology products and services. [SOURCE_3]",
+      "retrieved_document_ids": [
+        "435eb67a-6e47-546d-9b8b-7eb1e5e634fc",
+        "60b4dc22-c3b5-55ae-b0c6-db6aa9e1aa06",
+        "95f73f52-2031-5f37-9669-099fec8592ea",
+        "9b9affb6-68d3-52ca-91c9-8af9fe51774e",
+        "e701fbd3-dd7a-5935-b21f-d10e15ffd053"
+      ],
+      "source_documents": [
+        {
+          "document_id": "435eb67a-6e47-546d-9b8b-7eb1e5e634fc",
+          "filename": "07-sp-1308-workforce-management.pdf",
+          "chunk_text": "(CSF)",
+          "page_number": 3,
+          "section_title": "RESOURCES TO ALIGN CYBERSECURITY, ERM, AND WORKFORCE MANAGEMENT",
+          "slide_number": null,
+          "sheet_name": null,
+          "relevance_score": 0.21497905
+        },
+        {
+          "document_id": "60b4dc22-c3b5-55ae-b0c6-db6aa9e1aa06",
+          "filename": "02-sp-1299-csf-overview.pdf",
+          "chunk_text": "WHAT IS THE CSF 2.0…AND POPULAR WAYS TO USE IT?",
+          "page_number": 2,
+          "section_title": "WHAT IS THE CSF 2.0…AND POPULAR WAYS TO USE IT?",
+          "slide_number": null,
+          "sheet_name": null,
+          "relevance_score": 0.2707554
+        },
+        {
+          "document_id": "95f73f52-2031-5f37-9669-099fec8592ea",
+          "filename": "06-sp-1305-supply-chain-risk-management.pdf",
+          "chunk_text": "The CSF can help an organization become a smart acquirer and supplier of technology products  and services. This guide focuses on two ways the CSF can help you:",
+          "page_number": 2,
+          "section_title": "Use the CSF to Improve Your C-SCRM Processes",
+          "slide_number": null,
+          "sheet_name": null,
+          "relevance_score": 0.22522521
+        },
+        {
+          "document_id": "9b9affb6-68d3-52ca-91c9-8af9fe51774e",
+          "filename": "03-sp-1300-small-business.pdf",
+          "chunk_text": "This guide provides small-to-medium sized businesses (SMB), specifically those who have modest or no cybersecurity plans  in place, with considerations to kick-start their cybersecurity risk management strategy by using the NIST Cybersecurity  Framework (CSF) 2.0. The guide also can assist other relatively small organizations, such as non-profits, government  agencies, and schools. It is a supplement to the NIST CSF and is not intended to replace it.",
+          "page_number": 2,
+          "section_title": "Purpose",
+          "slide_number": null,
+          "sheet_name": null,
+          "relevance_score": 0.2684028
+        },
+        {
+          "document_id": "e701fbd3-dd7a-5935-b21f-d10e15ffd053",
+          "filename": "01-nist-csf-2.0-framework.pdf",
+          "chunk_text": "Ideally, the CSF will be used to address cybersecurity risks alongside other risks of the  enterprise, including those that are financial, privacy, supply chain, reputational, technological,  or physical in nature.",
+          "page_number": 5,
+          "section_title": null,
+          "slide_number": null,
+          "sheet_name": null,
+          "relevance_score": 0.2590668
+        }
+      ],
+      "citations": [
+        {
+          "source_label": "[SOURCE_3]",
+          "document_id": "95f73f52-2031-5f37-9669-099fec8592ea",
+          "filename": "06-sp-1305-supply-chain-risk-management.pdf",
+          "page_number": 2,
+          "section_title": "Use the CSF to Improve Your C-SCRM Processes",
+          "slide_number": null,
+          "sheet_name": null,
+          "chunk_text": "The CSF can help an organization become a smart acquirer and supplier of technology products  and services. This guide focuses on two ways the CSF can help you:",
+          "relevance_score": 0.22522521
+        }
+      ],
+      "abstained": false
+    },
+    {
+      "id": "nist-a009",
+      "question": "What does a CSF Target Profile specify?",
+      "relevant_document_ids": [
+        "9b9affb6-68d3-52ca-91c9-8af9fe51774e"
+      ],
+      "relevant_document_filenames": [
+        "03-sp-1300-small-business.pdf"
+      ],
+      "collection_name": "nist-csf-2-0-eval",
+      "unanswerable": false,
+      "reference_answer": "The CSF outcomes an organization has selected and prioritized to achieve its cybersecurity risk management objectives.",
+      "answer": "A CSF Target Profile specifies the desired Core outcomes that an organization has selected and prioritized for achieving its cybersecurity risk management objectives. [SOURCE_5]",
+      "retrieved_document_ids": [
+        "435eb67a-6e47-546d-9b8b-7eb1e5e634fc",
+        "a9204159-e5d4-5509-b373-522b5931debd",
+        "cce9e899-d34a-5a1d-86c4-38f15c6b726b",
+        "e701fbd3-dd7a-5935-b21f-d10e15ffd053"
+      ],
+      "source_documents": [
+        {
+          "document_id": "435eb67a-6e47-546d-9b8b-7eb1e5e634fc",
+          "filename": "07-sp-1308-workforce-management.pdf",
+          "chunk_text": "• A  Target Profile  specifies the desired CSF outcomes an organization has selected and prioritized for achieving its  cybersecurity risk management objectives. It considers anticipated changes to the organization’s cybersecurity  posture, such as: new requirements, new technology adoption, and trends in threat intelligence.",
+          "page_number": 7,
+          "section_title": "STEP 3: CREATE THE ORGANIZATIONAL PROFILE",
+          "slide_number": null,
+          "sheet_name": null,
+          "relevance_score": 0.17129546
+        },
+        {
+          "document_id": "a9204159-e5d4-5509-b373-522b5931debd",
+          "filename": "05-sp-1303-enterprise-risk-management.pdf",
+          "chunk_text": "•   CSF Profile",
+          "page_number": 7,
+          "section_title": "Feedback from CSF Informative References and the MEA cycle help  monitor and adjust risk response, appetite/tolerance, and policy.",
+          "slide_number": null,
+          "sheet_name": null,
+          "relevance_score": 0.16534895
+        },
+        {
+          "document_id": "cce9e899-d34a-5a1d-86c4-38f15c6b726b",
+          "filename": "04-sp-1301-organizational-profiles.pdf",
+          "chunk_text": "CSF Outcomes Current Profile Target Profile",
+          "page_number": 5,
+          "section_title": "CSF Outcomes Current Profile Target Profile",
+          "slide_number": null,
+          "sheet_name": null,
+          "relevance_score": 0.15182161
+        },
+        {
+          "document_id": "cce9e899-d34a-5a1d-86c4-38f15c6b726b",
+          "filename": "04-sp-1301-organizational-profiles.pdf",
+          "chunk_text": "CSF Outcomes Current Profile Target Profile",
+          "page_number": 6,
+          "section_title": "CSF Outcomes Current Profile Target Profile",
+          "slide_number": null,
+          "sheet_name": null,
+          "relevance_score": 0.15182161
+        },
+        {
+          "document_id": "e701fbd3-dd7a-5935-b21f-d10e15ffd053",
+          "filename": "01-nist-csf-2.0-framework.pdf",
+          "chunk_text": "CSF Target Profile  A part of an Organizational Profile that specifies the desired Core outcomes that an organization has selected and  prioritized for achieving its cybersecurity risk management objectives.",
+          "page_number": 31,
+          "section_title": null,
+          "slide_number": null,
+          "sheet_name": null,
+          "relevance_score": 0.15442044
+        }
+      ],
+      "citations": [
+        {
+          "source_label": "[SOURCE_5]",
+          "document_id": "e701fbd3-dd7a-5935-b21f-d10e15ffd053",
+          "filename": "01-nist-csf-2.0-framework.pdf",
+          "page_number": 31,
+          "section_title": null,
+          "slide_number": null,
+          "sheet_name": null,
+          "chunk_text": "CSF Target Profile  A part of an Organizational Profile that specifies the desired Core outcomes that an organization has selected and  prioritized for achieving its cybersecurity risk management objectives.",
+          "relevance_score": 0.15442044
+        }
+      ],
+      "abstained": false
+    },
+    {
+      "id": "nist-a010",
+      "question": "What is the first step in developing an Organizational Profile according to SP 1301?",
+      "relevant_document_ids": [
+        "cce9e899-d34a-5a1d-86c4-38f15c6b726b"
+      ],
+      "relevant_document_filenames": [
+        "04-sp-1301-organizational-profiles.pdf"
+      ],
+      "collection_name": "nist-csf-2-0-eval",
+      "unanswerable": false,
+      "reference_answer": "Scope the Organizational Profile.",
+      "answer": "The first step in developing an Organizational Profile according to SP 1301 is to scope the organizational profile [SOURCE_1].",
+      "retrieved_document_ids": [
+        "435eb67a-6e47-546d-9b8b-7eb1e5e634fc",
+        "95f73f52-2031-5f37-9669-099fec8592ea",
+        "cce9e899-d34a-5a1d-86c4-38f15c6b726b"
+      ],
+      "source_documents": [
+        {
+          "document_id": "435eb67a-6e47-546d-9b8b-7eb1e5e634fc",
+          "filename": "07-sp-1308-workforce-management.pdf",
+          "chunk_text": "STEP 1: SCOPE THE ORGANIZATIONAL PROFILE",
+          "page_number": 5,
+          "section_title": "STEP 1: SCOPE THE ORGANIZATIONAL PROFILE",
+          "slide_number": null,
+          "sheet_name": null,
+          "relevance_score": 0.20487446
+        },
+        {
+          "document_id": "435eb67a-6e47-546d-9b8b-7eb1e5e634fc",
+          "filename": "07-sp-1308-workforce-management.pdf",
+          "chunk_text": "STEP   2: GATHER THE INFORMATION NEEDED TO PREPARE THE ORGANIZATIONAL PROFILE",
+          "page_number": 6,
+          "section_title": "STEP   2: GATHER THE INFORMATION NEEDED TO PREPARE THE ORGANIZATIONAL PROFILE",
+          "slide_number": null,
+          "sheet_name": null,
+          "relevance_score": 0.20368516
+        },
+        {
+          "document_id": "435eb67a-6e47-546d-9b8b-7eb1e5e634fc",
+          "filename": "07-sp-1308-workforce-management.pdf",
+          "chunk_text": "STEP 3: CREATE THE ORGANIZATIONAL PROFILE",
+          "page_number": 7,
+          "section_title": "STEP 3: CREATE THE ORGANIZATIONAL PROFILE",
+          "slide_number": null,
+          "sheet_name": null,
+          "relevance_score": 0.1874569
+        },
+        {
+          "document_id": "95f73f52-2031-5f37-9669-099fec8592ea",
+          "filename": "06-sp-1305-supply-chain-risk-management.pdf",
+          "chunk_text": "•   Quick-Start Guide for Creating and Using Organizational  Profiles  (including Target Profiles)",
+          "page_number": 6,
+          "section_title": "Additional resources for creating Target Profiles",
+          "slide_number": null,
+          "sheet_name": null,
+          "relevance_score": 0.2206085
+        },
+        {
+          "document_id": "cce9e899-d34a-5a1d-86c4-38f15c6b726b",
+          "filename": "04-sp-1301-organizational-profiles.pdf",
+          "chunk_text": "A QUICK START GUIDE CREATE THE ORGANIZATIONAL PROFILE – PART 1",
+          "page_number": 5,
+          "section_title": "A QUICK START GUIDE CREATE THE ORGANIZATIONAL PROFILE – PART 1",
+          "slide_number": null,
+          "sheet_name": null,
+          "relevance_score": 0.19018325
+        }
+      ],
+      "citations": [
+        {
+          "source_label": "[SOURCE_1]",
+          "document_id": "435eb67a-6e47-546d-9b8b-7eb1e5e634fc",
+          "filename": "07-sp-1308-workforce-management.pdf",
+          "page_number": 5,
+          "section_title": "STEP 1: SCOPE THE ORGANIZATIONAL PROFILE",
+          "slide_number": null,
+          "sheet_name": null,
+          "chunk_text": "STEP 1: SCOPE THE ORGANIZATIONAL PROFILE",
+          "relevance_score": 0.20487446
+        }
+      ],
+      "abstained": false
+    },
+    {
+      "id": "nist-a011",
+      "question": "What does a Current Organizational Profile capture?",
+      "relevant_document_ids": [
+        "cce9e899-d34a-5a1d-86c4-38f15c6b726b"
+      ],
+      "relevant_document_filenames": [
+        "04-sp-1301-organizational-profiles.pdf"
+      ],
+      "collection_name": "nist-csf-2-0-eval",
+      "unanswerable": false,
+      "reference_answer": "The CSF outcomes the organization is currently achieving or attempting to achieve, including the extent to which they are achieved.",
+      "answer": "A Current Organizational Profile specifies the Core outcomes that an organization is currently achieving (or attempting to achieve) and characterizes how or to what extent each outcome is being achieved. \n[SOURCE_5]",
+      "retrieved_document_ids": [
+        "435eb67a-6e47-546d-9b8b-7eb1e5e634fc",
+        "6491d444-4b53-5b00-8c5a-b1fa2699c93f",
+        "cce9e899-d34a-5a1d-86c4-38f15c6b726b",
+        "e701fbd3-dd7a-5935-b21f-d10e15ffd053"
+      ],
+      "source_documents": [
+        {
+          "document_id": "435eb67a-6e47-546d-9b8b-7eb1e5e634fc",
+          "filename": "07-sp-1308-workforce-management.pdf",
+          "chunk_text": "Scope the Organizational Profile",
+          "page_number": 4,
+          "section_title": "START GUIDE",
+          "slide_number": null,
+          "sheet_name": null,
+          "relevance_score": 0.17112052
+        },
+        {
+          "document_id": "435eb67a-6e47-546d-9b8b-7eb1e5e634fc",
+          "filename": "07-sp-1308-workforce-management.pdf",
+          "chunk_text": "Create the Organizational Profile",
+          "page_number": 4,
+          "section_title": "START GUIDE",
+          "slide_number": null,
+          "sheet_name": null,
+          "relevance_score": 0.17931128
+        },
+        {
+          "document_id": "6491d444-4b53-5b00-8c5a-b1fa2699c93f",
+          "filename": "08-sp-1347-informative-references.pdf",
+          "chunk_text": "What is an Organizational Profile?",
+          "page_number": 8,
+          "section_title": "What is an Organizational Profile?",
+          "slide_number": null,
+          "sheet_name": null,
+          "relevance_score": 0.14449394
+        },
+        {
+          "document_id": "cce9e899-d34a-5a1d-86c4-38f15c6b726b",
+          "filename": "04-sp-1301-organizational-profiles.pdf",
+          "chunk_text": "Organizational Profiles",
+          "page_number": 1,
+          "section_title": "Organizational Profiles",
+          "slide_number": null,
+          "sheet_name": null,
+          "relevance_score": 0.18024096
+        },
+        {
+          "document_id": "e701fbd3-dd7a-5935-b21f-d10e15ffd053",
+          "filename": "01-nist-csf-2.0-framework.pdf",
+          "chunk_text": "1.   A  Current Profile  specifies the Core outcomes that an organization is currently achieving  (or attempting to achieve) and characterizes how or to what extent each outcome is  being achieved.",
+          "page_number": 11,
+          "section_title": null,
+          "slide_number": null,
+          "sheet_name": null,
+          "relevance_score": 0.17469701
+        }
+      ],
+      "citations": [
+        {
+          "source_label": "[SOURCE_5]",
+          "document_id": "e701fbd3-dd7a-5935-b21f-d10e15ffd053",
+          "filename": "01-nist-csf-2.0-framework.pdf",
+          "page_number": 11,
+          "section_title": null,
+          "slide_number": null,
+          "sheet_name": null,
+          "chunk_text": "1.   A  Current Profile  specifies the Core outcomes that an organization is currently achieving  (or attempting to achieve) and characterizes how or to what extent each outcome is  being achieved.",
+          "relevance_score": 0.17469701
+        }
+      ],
+      "abstained": false
+    },
+    {
+      "id": "nist-a012",
+      "question": "What does a gap analysis compare, and what can its results inform?",
+      "relevant_document_ids": [
+        "cce9e899-d34a-5a1d-86c4-38f15c6b726b"
+      ],
+      "relevant_document_filenames": [
+        "04-sp-1301-organizational-profiles.pdf"
+      ],
+      "collection_name": "nist-csf-2-0-eval",
+      "unanswerable": false,
+      "reference_answer": "It compares the Current and Target Profiles to identify gaps and inform an action plan.",
+      "answer": "A gap analysis compares the Current and Target Profiles to identify differences between the two. The results of a gap analysis can inform the development of a prioritized action plan. [SOURCE_2]",
+      "retrieved_document_ids": [
+        "435eb67a-6e47-546d-9b8b-7eb1e5e634fc",
+        "6491d444-4b53-5b00-8c5a-b1fa2699c93f",
+        "cce9e899-d34a-5a1d-86c4-38f15c6b726b",
+        "e701fbd3-dd7a-5935-b21f-d10e15ffd053"
+      ],
+      "source_documents": [
+        {
+          "document_id": "435eb67a-6e47-546d-9b8b-7eb1e5e634fc",
+          "filename": "07-sp-1308-workforce-management.pdf",
+          "chunk_text": "Analyze gaps and create an action  plan",
+          "page_number": 4,
+          "section_title": "START GUIDE",
+          "slide_number": null,
+          "sheet_name": null,
+          "relevance_score": 0.31325275
+        },
+        {
+          "document_id": "435eb67a-6e47-546d-9b8b-7eb1e5e634fc",
+          "filename": "07-sp-1308-workforce-management.pdf",
+          "chunk_text": "Overview:  Once the team has completed the Current and Target profiles, conduct a gap analysis to identify, at a very high level, the risks  created by gaps exposed between Current and Target. This gap analysis will support the development of a prioritized action plan  supported by a risk register.",
+          "page_number": 8,
+          "section_title": "STEP 4: ANALYZE GAPS BETWEEN CURRENT AND TARGET PROFILES AND CREATE AN ACTION PLAN",
+          "slide_number": null,
+          "sheet_name": null,
+          "relevance_score": 0.26111597
+        },
+        {
+          "document_id": "6491d444-4b53-5b00-8c5a-b1fa2699c93f",
+          "filename": "08-sp-1347-informative-references.pdf",
+          "chunk_text": "gap",
+          "page_number": 8,
+          "section_title": "gap",
+          "slide_number": null,
+          "sheet_name": null,
+          "relevance_score": 0.25560677
+        },
+        {
+          "document_id": "cce9e899-d34a-5a1d-86c4-38f15c6b726b",
+          "filename": "04-sp-1301-organizational-profiles.pdf",
+          "chunk_text": "How to Analyze Gaps",
+          "page_number": 7,
+          "section_title": "How to Analyze Gaps",
+          "slide_number": null,
+          "sheet_name": null,
+          "relevance_score": 0.21791303
+        },
+        {
+          "document_id": "e701fbd3-dd7a-5935-b21f-d10e15ffd053",
+          "filename": "01-nist-csf-2.0-framework.pdf",
+          "chunk_text": "4.   Analyze the gaps between the Current and Target Profiles, and create an action plan.   Conduct a gap analysis to identify and analyze the differences between the Current and  Target Profiles, and develop a prioritized action plan (e.g., risk register, risk detail report,  Plan of Action and Milestones [POA&M]) to address those gaps.",
+          "page_number": 12,
+          "section_title": null,
+          "slide_number": null,
+          "sheet_name": null,
+          "relevance_score": 0.3145394
+        }
+      ],
+      "citations": [
+        {
+          "source_label": "[SOURCE_2]",
+          "document_id": "435eb67a-6e47-546d-9b8b-7eb1e5e634fc",
+          "filename": "07-sp-1308-workforce-management.pdf",
+          "page_number": 8,
+          "section_title": "STEP 4: ANALYZE GAPS BETWEEN CURRENT AND TARGET PROFILES AND CREATE AN ACTION PLAN",
+          "slide_number": null,
+          "sheet_name": null,
+          "chunk_text": "Overview:  Once the team has completed the Current and Target profiles, conduct a gap analysis to identify, at a very high level, the risks  created by gaps exposed between Current and Target. This gap analysis will support the development of a prioritized action plan  supported by a risk register.",
+          "relevance_score": 0.26111597
+        }
+      ],
+      "abstained": false
+    },
+    {
+      "id": "nist-a013",
+      "question": "What resource does SP 1301 recommend using to record and organize profile information?",
+      "relevant_document_ids": [
+        "cce9e899-d34a-5a1d-86c4-38f15c6b726b"
+      ],
+      "relevant_document_filenames": [
+        "04-sp-1301-organizational-profiles.pdf"
+      ],
+      "collection_name": "nist-csf-2-0-eval",
+      "unanswerable": false,
+      "reference_answer": "The CSF Organizational Profile template, which organizations can download and customize.",
+      "answer": "SP 1301 recommends using a \"Create and Use Organizational Profiles\" resource to record and organize profile information. [SOURCE_4]",
+      "retrieved_document_ids": [
+        "435eb67a-6e47-546d-9b8b-7eb1e5e634fc",
+        "95f73f52-2031-5f37-9669-099fec8592ea",
+        "9b9affb6-68d3-52ca-91c9-8af9fe51774e",
+        "cce9e899-d34a-5a1d-86c4-38f15c6b726b",
+        "e701fbd3-dd7a-5935-b21f-d10e15ffd053"
+      ],
+      "source_documents": [
+        {
+          "document_id": "435eb67a-6e47-546d-9b8b-7eb1e5e634fc",
+          "filename": "07-sp-1308-workforce-management.pdf",
+          "chunk_text": "STEP   2: GATHER THE INFORMATION NEEDED TO PREPARE THE ORGANIZATIONAL PROFILE",
+          "page_number": 6,
+          "section_title": "STEP   2: GATHER THE INFORMATION NEEDED TO PREPARE THE ORGANIZATIONAL PROFILE",
+          "slide_number": null,
+          "sheet_name": null,
+          "relevance_score": 0.33059436
+        },
+        {
+          "document_id": "95f73f52-2031-5f37-9669-099fec8592ea",
+          "filename": "06-sp-1305-supply-chain-risk-management.pdf",
+          "chunk_text": "•   Quick-Start Guide for Creating and Using Organizational  Profiles  (including Target Profiles)",
+          "page_number": 6,
+          "section_title": "Additional resources for creating Target Profiles",
+          "slide_number": null,
+          "sheet_name": null,
+          "relevance_score": 0.3309322
+        },
+        {
+          "document_id": "9b9affb6-68d3-52ca-91c9-8af9fe51774e",
+          "filename": "03-sp-1300-small-business.pdf",
+          "chunk_text": "Profiles and Additional Resources",
+          "page_number": 9,
+          "section_title": "Profiles and Additional Resources",
+          "slide_number": null,
+          "sheet_name": null,
+          "relevance_score": 0.3163379
+        },
+        {
+          "document_id": "cce9e899-d34a-5a1d-86c4-38f15c6b726b",
+          "filename": "04-sp-1301-organizational-profiles.pdf",
+          "chunk_text": "Create and Use Organizational Profiles",
+          "page_number": 2,
+          "section_title": "Create and Use Organizational Profiles",
+          "slide_number": null,
+          "sheet_name": null,
+          "relevance_score": 0.33541805
+        },
+        {
+          "document_id": "e701fbd3-dd7a-5935-b21f-d10e15ffd053",
+          "filename": "01-nist-csf-2.0-framework.pdf",
+          "chunk_text": "2.   Gather the information needed to prepare the Organizational Profile.  Examples of  information may include organizational policies, risk management priorities and  resources, enterprise risk profiles, business impact analysis (BIA) registers, cybersecurity  requirements and standards followed by the organization, practices and tools (e.g.,  procedures and safeguards), and work roles.",
+          "page_number": 12,
+          "section_title": null,
+          "slide_number": null,
+          "sheet_name": null,
+          "relevance_score": 0.32766354
+        }
+      ],
+      "citations": [
+        {
+          "source_label": "[SOURCE_4]",
+          "document_id": "cce9e899-d34a-5a1d-86c4-38f15c6b726b",
+          "filename": "04-sp-1301-organizational-profiles.pdf",
+          "page_number": 2,
+          "section_title": "Create and Use Organizational Profiles",
+          "slide_number": null,
+          "sheet_name": null,
+          "chunk_text": "Create and Use Organizational Profiles",
+          "relevance_score": 0.33541805
+        }
+      ],
+      "abstained": false
+    }
+  ],
+  "metrics": {
+    "question_count": 13,
+    "retrieval_hit_rate_at_k": 0.8461538461538461,
+    "retrieval_denominator": 13,
+    "answer_accuracy_human_reviewed": null,
+    "hallucination_rate_human_reviewed": null,
+    "human_reviewed_count": 0,
+    "at_least_20_human_reviews": false,
+    "unanswerable_abstention_rate": null,
+    "unanswerable_denominator": 0
+  }
+}
