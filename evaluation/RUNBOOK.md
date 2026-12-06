@@ -203,10 +203,13 @@ Generate several queries and an ingestion request, then open:
 - Grafana: `http://localhost:3000` — open the provisioned **DocEnquire service health**
   dashboard.
 
-Wait for scrape intervals and send a few more API requests if panels are empty. Capture
-`07-grafana-dashboard.png` with the five panels visible and non-empty data. Also keep
-`08-prometheus-target.png` if you want evidence that scraping is active. The Grafana
-dashboard screenshot should not contain credentials or personal data.
+Wait for scrape intervals and send a few more API requests if panels are empty. Current
+Grafana evidence is stored as two viewport captures under
+`evaluation/evidence/nist_csf/`: `grafana-dashboard-upper.png` and
+`grafana-dashboard-lower.png`. Together they show the dashboard panels; the
+`evaluation/evidence/README.md` index describes the captures and their limits. If
+capturing a fresh single-view dashboard or Prometheus target screenshot, save it in
+that same folder and update the index. Do not capture credentials or personal data.
 
 ## 10. Run a no-egress smoke check
 
@@ -219,24 +222,25 @@ docker compose -f docker-compose.yml -f docker-compose.no-egress.yml up --build 
 docker compose ps
 ```
 
-Verify internal service communication still works by checking the API health endpoint.
-From a one-off API container attached to the internal-only network, verify an external
-request fails:
+The overlay does not publish the API port to the host, so `localhost:8000` may refuse
+connections while it is active. Run both checks inside the running API container:
 
 ```powershell
-docker compose -f docker-compose.yml -f docker-compose.no-egress.yml run --rm --no-deps `
-  --entrypoint python api -c "import urllib.request; urllib.request.urlopen('https://example.com', timeout=5)"
+docker compose -f docker-compose.yml -f docker-compose.no-egress.yml exec -T api `
+  python -c "import urllib.request; print(urllib.request.urlopen('http://127.0.0.1:8000/api/v1/health/', timeout=15).read().decode())"
+docker compose -f docker-compose.yml -f docker-compose.no-egress.yml exec -T api `
+  python -c "import urllib.request; urllib.request.urlopen('https://example.com', timeout=5)"
 ```
 
-The last command is expected to fail due to unavailable egress. Record the exact
-command, observed failure, and successful internal health check. This demonstrates
-container network egress blocking for this Compose configuration; it is not a general
-host-level security audit.
+The first command should return a healthy response with a nonzero document count. The
+second command is expected to fail due to unavailable egress. Record both results. This
+demonstrates container network egress blocking for this Compose configuration; it is not
+a general host-level security audit.
 
 Return to normal networking afterward if needed:
 
 ```powershell
-docker compose down
+docker compose -f docker-compose.yml -f docker-compose.no-egress.yml down
 docker compose up -d
 ```
 
@@ -255,7 +259,8 @@ Update the root README with:
 - model names/tags and the one changed setting;
 - what the no-egress check did and did not verify;
 - known limitations, including regex redaction and small evaluation sample size;
-- a relative image link to `evaluation/evidence/07-grafana-dashboard.png`.
+- relative image links to the current Grafana captures in
+  `evaluation/evidence/nist_csf/`.
 
 Never put unrun results in the report. The evaluation answers and human labels are
 generated locally and should be reviewed before sharing or publishing.
