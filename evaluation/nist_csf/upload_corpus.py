@@ -92,6 +92,14 @@ def main() -> None:
                     f"Document ID mismatch for {item['filename']}: "
                     f"expected {item['document_id']}, got {result['document_id']}"
                 )
+            if item["document_id"] not in indexed_document_ids(
+                client, item["collection_name"]
+            ):
+                raise RuntimeError(
+                    f"API accepted {item['filename']} but its document ID is absent "
+                    "from the vector store. Check for a stale PostgreSQL job marked "
+                    "indexed while the Chroma document is missing."
+                )
             indexed.add(item["document_id"])
             print(
                 f"Uploaded {item['filename']}: "

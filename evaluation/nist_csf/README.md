@@ -44,8 +44,9 @@ Run from the repository root in PowerShell:
 ```
 
 The uploader uses the isolated `nist-csf-2-0-eval` collection and checks each file
-hash and returned document ID. Do not mix these documents with the existing
-`default` collection used by the synthetic experiment.
+hash, returned document ID, and presence in the vector store after upload. Do not
+mix these documents with the existing `default` collection used by the synthetic
+experiment.
 
 ## Evaluation
 
@@ -60,6 +61,13 @@ retrieval settings; change only the prompt. Manually label answer correctness
 and unsupported claims for at least 20 outputs (preferably all 56). Measure
 retrieval hit@k, answer accuracy, unsupported-claim rate, and abstention.
 Citation correctness is not a scored metric for this experiment.
+
+The baseline and prompt-v2 runs are complete and all 56 outputs in each have
+been manually reviewed. See the [evaluation report](./EVALUATION.md) for results,
+interpretation, and limitations. The raw outputs and reviewed score files are
+preserved in this directory. Screenshots are collected in the project
+[evidence index](../evidence/README.md); the index distinguishes completed evidence
+from older or still-missing items.
 
 Run each configuration from the repository root in PowerShell, with the
 corresponding prompt active in the API:

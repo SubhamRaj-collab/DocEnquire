@@ -50,6 +50,8 @@ Services: API `:8000`, Grafana `:3000`, Prometheus `:9090`, plus internal Chroma
 Ollama, and PostgreSQL. Grafana's provisioned dashboard is named **DocEnquire service
 health**. For real deployments, replace the example PostgreSQL credentials, restrict
 published ports, configure authentication/TLS, and manage secrets outside Compose.
+Chroma's server path is explicitly set to `/chroma/chroma`, matching its named-volume
+mount so indexed data survives container recreation.
 
 To disable container egress after downloading and persisting the model weights, use
 the internal-only network overlay:
@@ -60,8 +62,10 @@ docker compose -f docker-compose.yml -f docker-compose.no-egress.yml up --build 
 
 This prevents Compose services from reaching external networks; it does not prevent
 access to services on the same internal network. It also means Ollama cannot download
-models while the overlay is active. The no-egress configuration is provided, but has
-not been executed in this development environment.
+models while the overlay is active. The API health check succeeded from inside the API
+container with all 3,502 NIST chunks indexed, while an external request failed DNS
+resolution as expected. The API port is not available from host `localhost` while this
+overlay is active; see the [no-egress runbook](./evaluation/RUNBOOK.md).
 
 ## API and data flow
 
@@ -108,9 +112,16 @@ failures.
 
 The dashboard definition is provisioned at
 [`observability/grafana/dashboards/docenquire.json`](./observability/grafana/dashboards/docenquire.json).
-A live screenshot is not included yet because the Docker engine was unavailable to
-start Grafana during the initial implementation. The evaluation runbook lists the
-dashboard panels to populate and capture.
+Grafana was later started and exercised locally. The dashboard was captured in two
+viewport screenshots to show all panels:
+
+![DocEnquire Grafana dashboard: upper panels](./evaluation/evidence/nist_csf/grafana-dashboard-upper.png)
+
+![DocEnquire Grafana dashboard: lower panels](./evaluation/evidence/nist_csf/grafana-dashboard-lower.png)
+
+The captures show the dashboard at that time; they are not a live health guarantee.
+See the [evidence index](./evaluation/evidence/README.md) for what has been captured
+and what remains outstanding.
 
 ## Evaluation status
 
@@ -154,11 +165,23 @@ follow the [evaluation runbook](./evaluation/RUNBOOK.md) for exact commands, hum
 labeling, comparison, and evidence capture. The files are generated for this project
 and contain no real organizational material or personal data.
 
-A separate NIST CSF 2.0 public-source corpus has now been assembled at
-[evaluation/nist_csf/](./evaluation/nist_csf/). It contains 17 documents across the
-seven supported formats and has not yet been evaluated. The synthetic results above
-do not apply to it; create a new question set and run a fresh baseline/prompt-v2
-comparison for the public corpus.
+A separate evaluation has now been completed on the curated NIST CSF 2.0
+public-source corpus at [evaluation/nist_csf/](./evaluation/nist_csf/). It contains
+17 documents across the seven supported formats and uses a separate 56-question
+set. These results are independent of the synthetic-corpus results above.
+
+| Metric | NIST baseline | NIST prompt v2 |
+|---|---:|---:|
+| Retrieval hit rate@5 | 38/44 (86.36%) | 38/44 (86.36%) |
+| Human-reviewed answer accuracy | 42/56 (75.00%) | 38/56 (67.86%) |
+| Human-reviewed unsupported-claim rate | 13/56 (23.21%) | 16/56 (28.57%) |
+| Automatically detected unanswerable abstention | 12/12 (100%) | 12/12 (100%) |
+
+On this question set, prompt-v2 did not improve the measured metrics. The labels
+were assigned by one project owner, and abstention is detected by response-text
+matching. The evaluation is small and corpus-specific; see the detailed
+[NIST evaluation report](./evaluation/nist_csf/EVALUATION.md) for methodology,
+interpretation, run files, and limitations.
 
 The exact prompt snapshots are preserved at
 [evaluation/rag_system.baseline.txt](./evaluation/rag_system.baseline.txt) and

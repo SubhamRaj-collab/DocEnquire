@@ -13,6 +13,7 @@ should not be presented as live system state.
 | `04-abstention-check.json` | Earlier unanswerable-question response | One example does not establish a rate |
 | `synthetic-baseline-metrics.png` | Earlier synthetic-corpus baseline score | Keep separate from NIST results |
 | `current-services-six.png` | Compose output showing all six services running | Snapshot only; verify `docker compose ps` for current status |
+| `github-actions-ci-passing.png` | GitHub Actions `test` job succeeded; Ruff passed and pytest reported 9 passed | Snapshot includes non-failing Ruff `noqa` and pytest-asyncio deprecation warnings |
 | `historical-service-state-4-containers.png` | Older Compose output | Shows API, Chroma, Ollama, and PostgreSQL only; it does not prove all six services were running |
 | [`nist_csf/baseline-final-review-56.png`](./nist_csf/baseline-final-review-56.png) | NIST baseline score after all 56 answers were reviewed | The actual JSON score files remain authoritative |
 | [`nist_csf/baseline-partial-review-33.png`](./nist_csf/baseline-partial-review-33.png) | Earlier partial NIST baseline score | Superseded; only 33 answers were reviewed at that point |
@@ -25,7 +26,6 @@ should not be presented as live system state.
 ## Evidence still to capture
 
 - A prompt-v2 console score screenshot, if a visual score artifact is desired.
-- A passing GitHub Actions CI run.
 
 Do not label missing evidence as completed. For evaluation numbers, use the
 machine-readable reviewed files under `evaluation/nist_csf/` and the report in
